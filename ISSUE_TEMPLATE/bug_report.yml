@@ -1,0 +1,74 @@
+name: Bug report
+description: Something doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. A minimal way to reproduce it is the fastest route to a fix.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Where does it happen?
+      multiple: true
+      options:
+        - Phone app on iOS
+        - Phone app on Android
+        - Glasses web app
+        - Simulated glasses or preview
+        - Docs or website
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Glasses
+      multiple: true
+      options:
+        - Ray-Ban Meta
+        - Meta Ray-Ban Display
+        - Oakley Meta HSTN
+        - Oakley Meta Vanguard
+        - Simulated glasses
+        - Not relevant
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Include the error code if you got one.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Steps, or a minimal snippet or repository.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: The `@nosebridge/*` package versions, plus the phone, OS, Meta AI app and glasses software versions that apply.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant console, Xcode, Logcat or Metro output. It's formatted as code automatically.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and discussions.
+          required: true
