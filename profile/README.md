@@ -1,11 +1,9 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
-    <img src="logo-light.svg" alt="Nosebridge logo" width="72" height="72">
+    <img src="logo-light.svg" alt="Nosebridge" height="48">
   </picture>
 </p>
-
-<h1 align="center">Nosebridge</h1>
 
 <p align="center">
   <b>Build apps for Meta's AI glasses in TypeScript.</b><br>

@@ -16,6 +16,10 @@ GitHub uses a default only in a public repository of the organization that doesn
 itself. The [main repository](https://github.com/nosebridge/nosebridge) has its own copies, made for
 the SDK. When you change a policy here (contacts, response times, scope), change it there too.
 
+The logos in `profile/` are copies of the horizontal lockup from
+[nosebridge/brand](https://github.com/nosebridge/brand) (`logo/lockup/svg/`). When the logo
+changes there, copy the new files here.
+
 The profile README describes what exists today and what's planned. Update it when a package or
 tool ships, and keep it in line with the main README and [nosebridge.dev](https://nosebridge.dev).
 
